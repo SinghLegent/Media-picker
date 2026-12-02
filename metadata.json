@@ -1,0 +1,6 @@
+{
+  "name": "Media Vault",
+  "description": "Personal household media management workspace for authorized video, audio, and image downloads, local audio extraction, and private file organization.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

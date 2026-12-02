@@ -1,0 +1,20 @@
+<resources>
+    <string name="app_name">Media Vault</string>
+    <string name="brand_logo">MEDIA VAULT</string>
+    <string name="hero_heading">Your Media. Your Control.</string>
+    <string name="hero_subtitle">Your personal media management workspace.</string>
+    <string name="url_input_hint">Paste your video or image link here…</string>
+    <string name="action_paste">Paste</string>
+    <string name="action_clear">Clear</string>
+    <string name="action_fetch_info">Fetch Media Info</string>
+    <string name="action_download">Download</string>
+    <string name="nav_home">Home</string>
+    <string name="nav_downloads">Downloads</string>
+    <string name="nav_history">History</string>
+    <string name="nav_settings">Settings</string>
+    <string name="supported_platforms_title">Supported Platforms</string>
+    <string name="batch_mode_title">Batch Queue</string>
+    <string name="audio_extractor_title">Local Audio Extractor</string>
+    <string name="watermark_policy_notice">Original watermark-free sources are exported cleanly. Third-party attribution watermarks are never removed or altered.</string>
+    <string name="privacy_badge">Private Household • Local-Only</string>
+</resources>
